@@ -4,3 +4,5 @@ logs
 *.npy
 .ipynb_checkpoints
 figures/.regrid_weights
+figures/pdf/FigureS9.pdf
+figures/pdf/FigureS8.pdf
