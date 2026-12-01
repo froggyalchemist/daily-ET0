@@ -18,7 +18,7 @@ Click a title below to expand the figure.
 
 **A–B.** Example of thirstwave detection at one grid cell and schematic of the metrics (intensity, duration). **C–H.** Global maps of frequency, intensity and duration, and their trends.
 
-<img src="png/Figure1_full.png" alt="Figure 1" width="100%">
+<img src="png/Figure1_combined.png" alt="Figure 1" width="100%">
 
 </details>
 
